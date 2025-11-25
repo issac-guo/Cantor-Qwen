@@ -1,0 +1,1 @@
+huggingface-cli download --repo-type dataset --resume-download AI4Math/MathVista --local-dir AI4Math/MathVista

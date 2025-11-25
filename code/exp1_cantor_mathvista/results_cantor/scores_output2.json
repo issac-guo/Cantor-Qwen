@@ -1,0 +1,335 @@
+{
+    "average": {
+        "accuracy": 0.6178010471204188,
+        "correct": 118,
+        "total": 191
+    },
+    "question_type": {
+        "multi_choice": {
+            "accuracy": 0.7352941176470589,
+            "correct": 75,
+            "total": 102
+        },
+        "free_form": {
+            "accuracy": 0.48314606741573035,
+            "correct": 43,
+            "total": 89
+        }
+    },
+    "answer_type": {
+        "text": {
+            "accuracy": 0.7352941176470589,
+            "correct": 75,
+            "total": 102
+        },
+        "integer": {
+            "accuracy": 0.5061728395061729,
+            "correct": 41,
+            "total": 81
+        },
+        "float": {
+            "accuracy": 0.25,
+            "correct": 2,
+            "total": 8
+        }
+    },
+    "language": {
+        "chinese": {
+            "accuracy": 0.7857142857142857,
+            "correct": 11,
+            "total": 14
+        },
+        "english": {
+            "accuracy": 0.6045197740112994,
+            "correct": 107,
+            "total": 177
+        }
+    },
+    "source": {
+        "TextVQA": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+        },
+        "AI2D": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+        },
+        "GEOS": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+        },
+        "PlotQA": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+        },
+        "UniGeo": {
+            "accuracy": 0.9166666666666666,
+            "correct": 11,
+            "total": 12
+        },
+        "FigureQA": {
+            "accuracy": 0.9090909090909091,
+            "correct": 10,
+            "total": 11
+        },
+        "Geometry3K": {
+            "accuracy": 0.8571428571428571,
+            "correct": 6,
+            "total": 7
+        },
+        "ScienceQA": {
+            "accuracy": 0.8,
+            "correct": 4,
+            "total": 5
+        },
+        "GeoQA+": {
+            "accuracy": 0.7857142857142857,
+            "correct": 11,
+            "total": 14
+        },
+        "TabMWP": {
+            "accuracy": 0.75,
+            "correct": 6,
+            "total": 8
+        },
+        "VQA2.0": {
+            "accuracy": 0.7142857142857143,
+            "correct": 5,
+            "total": 7
+        },
+        "TQA": {
+            "accuracy": 0.6666666666666666,
+            "correct": 4,
+            "total": 6
+        },
+        "FunctionQA": {
+            "accuracy": 0.6666666666666666,
+            "correct": 10,
+            "total": 15
+        },
+        "DVQA": {
+            "accuracy": 0.6,
+            "correct": 6,
+            "total": 10
+        },
+        "ChartQA": {
+            "accuracy": 0.6,
+            "correct": 6,
+            "total": 10
+        },
+        "Super-CLEVR": {
+            "accuracy": 0.5384615384615384,
+            "correct": 7,
+            "total": 13
+        },
+        "IconQA": {
+            "accuracy": 0.5,
+            "correct": 7,
+            "total": 14
+        },
+        "IQTest": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+        },
+        "CLEVR-Math": {
+            "accuracy": 0.375,
+            "correct": 6,
+            "total": 16
+        },
+        "KVQA": {
+            "accuracy": 0.15384615384615385,
+            "correct": 2,
+            "total": 13
+        },
+        "SciBench": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+        },
+        "TheoremQA": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+        },
+        "PaperQA": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+        },
+        "VQA-AS": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+        },
+        "A-OKVQA": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+        }
+    },
+    "category": {
+        "general-vqa": {
+            "accuracy": 0.625,
+            "correct": 55,
+            "total": 88
+        },
+        "math-targeted-vqa": {
+            "accuracy": 0.6116504854368932,
+            "correct": 63,
+            "total": 103
+        }
+    },
+    "task": {
+        "geometry problem solving": {
+            "accuracy": 0.8571428571428571,
+            "correct": 30,
+            "total": 35
+        },
+        "textbook question answering": {
+            "accuracy": 0.6571428571428571,
+            "correct": 23,
+            "total": 35
+        },
+        "figure question answering": {
+            "accuracy": 0.6521739130434783,
+            "correct": 30,
+            "total": 46
+        },
+        "math word problem": {
+            "accuracy": 0.5,
+            "correct": 19,
+            "total": 38
+        },
+        "visual question answering": {
+            "accuracy": 0.43243243243243246,
+            "correct": 16,
+            "total": 37
+        }
+    },
+    "context": {
+        "scatter plot": {
+            "accuracy": 0.8888888888888888,
+            "correct": 8,
+            "total": 9
+        },
+        "geometry diagram": {
+            "accuracy": 0.868421052631579,
+            "correct": 33,
+            "total": 38
+        },
+        "line plot": {
+            "accuracy": 0.8333333333333334,
+            "correct": 5,
+            "total": 6
+        },
+        "function plot": {
+            "accuracy": 0.6666666666666666,
+            "correct": 10,
+            "total": 15
+        },
+        "table": {
+            "accuracy": 0.6666666666666666,
+            "correct": 6,
+            "total": 9
+        },
+        "bar chart": {
+            "accuracy": 0.65,
+            "correct": 13,
+            "total": 20
+        },
+        "scientific figure": {
+            "accuracy": 0.5882352941176471,
+            "correct": 10,
+            "total": 17
+        },
+        "pie chart": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+        },
+        "synthetic scene": {
+            "accuracy": 0.4482758620689655,
+            "correct": 13,
+            "total": 29
+        },
+        "puzzle test": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+        },
+        "natural image": {
+            "accuracy": 0.44,
+            "correct": 11,
+            "total": 25
+        },
+        "abstract scene": {
+            "accuracy": 0.3333333333333333,
+            "correct": 4,
+            "total": 12
+        }
+    },
+    "grade": {
+        "high school": {
+            "accuracy": 0.8461538461538461,
+            "correct": 44,
+            "total": 52
+        },
+        "daily life": {
+            "accuracy": 0.5833333333333334,
+            "correct": 42,
+            "total": 72
+        },
+        "elementary school": {
+            "accuracy": 0.4782608695652174,
+            "correct": 22,
+            "total": 46
+        },
+        "college": {
+            "accuracy": 0.47619047619047616,
+            "correct": 10,
+            "total": 21
+        }
+    },
+    "skills": {
+        "geometry reasoning": {
+            "accuracy": 0.8372093023255814,
+            "correct": 36,
+            "total": 43
+        },
+        "algebraic reasoning": {
+            "accuracy": 0.7592592592592593,
+            "correct": 41,
+            "total": 54
+        },
+        "statistical reasoning": {
+            "accuracy": 0.7111111111111111,
+            "correct": 32,
+            "total": 45
+        },
+        "scientific reasoning": {
+            "accuracy": 0.65,
+            "correct": 13,
+            "total": 20
+        },
+        "arithmetic reasoning": {
+            "accuracy": 0.4810126582278481,
+            "correct": 38,
+            "total": 79
+        },
+        "logical reasoning": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+        },
+        "numeric commonsense": {
+            "accuracy": 0.4074074074074074,
+            "correct": 11,
+            "total": 27
+        }
+    }
+}

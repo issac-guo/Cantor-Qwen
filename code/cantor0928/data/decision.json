@@ -1,0 +1,8 @@
+{
+    "query": "Which method performs best on ScienQA?",
+    "decision": "Answer:  \n[\"This question does not require any modules and can be answered directly based on the information provided.\"]  \n\nThe table in the image lists various methods along with their performance scores on different categories of questions from ScienQA. The method \"LLaMA-Adapter\" has the highest average score (85.19), which is bolded to indicate it is the best-performing method. Therefore, no further analysis or module usage is required to determine that LLaMA-Adapter performs best on ScienQA.\n",
+    "sub-tasks": [],
+    "sub-answers": [],
+    "supplementary_information": "Answer:  \n[\"This question does not require any modules and can be answered directly based on the information provided.\"]  \n\nThe table in the image lists various methods along with their performance scores on different categories of questions from ScienQA. The method \"LLaMA-Adapter\" has the highest average score (85.19), which is bolded to indicate it is the best-performing method. Therefore, no further analysis or module usage is required to determine that LLaMA-Adapter performs best on ScienQA.\n",
+    "response": " Rationale: The average temperature in Detroit, Michigan is 26\u00b0F in January, 31\u00b0F in February, 40\u00b0F in March, 50\u00b0F in April, 60\u00b0F in May, 70\u00b0F in June, 75\u00b0F in July, 73\u00b0F in August, 65\u00b0F in September, 52\u00b0F in October, 40\u00b0F in November, and 29\u00b0F in December. The hottest month is July, with an average temperature of 75\u00b0F.\nAnswer: July"
+}

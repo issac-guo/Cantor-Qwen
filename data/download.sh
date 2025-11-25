@@ -1,0 +1,1 @@
+huggingface-cli download --repo-type dataset --resume-download derek-thomas/ScienceQA --local-dir derek-thomas/ScienceQA
